@@ -1,0 +1,12 @@
+[14-Feb-2026 11:34:12 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[14-Feb-2026 11:35:42 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[14-Feb-2026 11:35:45 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[14-Feb-2026 11:35:46 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[14-Feb-2026 11:41:25 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[14-Feb-2026 11:45:27 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[14-Feb-2026 11:48:29 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[16-Feb-2026 12:32:35 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[20-Feb-2026 13:22:30 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
+[21-Feb-2026 04:48:58 UTC] PHP Notice:  Undefined variable: _SESSION in /home/samecompany/public_html/.backup/app/donee.php on line 12
+[21-Feb-2026 04:48:58 UTC] PHP Notice:  Undefined variable: _SESSION in /home/samecompany/public_html/.backup/app/donee.php on line 14
+[24-Feb-2026 10:49:56 UTC] PHP Notice:  Undefined variable: val_fee in /home/samecompany/public_html/.backup/app/boxid.php on line 169
